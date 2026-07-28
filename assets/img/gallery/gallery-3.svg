@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Placeholder">
+  <rect width="800" height="600" fill="#e8f0fb"/>
+  <rect x="8" y="8" width="784" height="584" fill="none" stroke="#1a5fb4" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="14 10" rx="8"/>
+  <g fill="none" stroke="#1a5fb4" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="358" y="238" width="84" height="64" rx="6"/>
+    <circle cx="382" cy="258" r="8"/>
+    <path d="M358 284l26-24 22 20 14-12 22 20"/>
+  </g>
+  <text x="400" y="326" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="21" font-weight="700" fill="#1a5fb4" text-anchor="middle">Photo 3</text>
+  <text x="400" y="354" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="16" fill="#1a5fb4" fill-opacity="0.75" text-anchor="middle">50 m roll being laid out</text>
+</svg>

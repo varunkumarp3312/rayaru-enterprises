@@ -255,13 +255,6 @@ a.card:hover,
   font-size: var(--text-sm);
 }
 
-.card__link {
-  margin-top: var(--space-5);
-  font-size: var(--text-sm);
-  font-weight: 600;
-  color: var(--color-brand);
-}
-
 /* --- Feature badges ------------------------------------------------------- */
 
 .badges {
@@ -367,25 +360,6 @@ video.gallery__media {
 }
 
 .spec-table td {
-  color: var(--color-text-muted);
-}
-
-/* --- Stats ---------------------------------------------------------------- */
-
-.stat {
-  text-align: center;
-}
-
-.stat__value {
-  display: block;
-  font-size: var(--text-3xl);
-  font-weight: 700;
-  color: var(--color-brand);
-  line-height: 1.1;
-}
-
-.stat__label {
-  font-size: var(--text-sm);
   color: var(--color-text-muted);
 }
 

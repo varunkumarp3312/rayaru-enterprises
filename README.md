@@ -132,26 +132,27 @@ returns 2xx on success.
 
 ## Before going live
 
-Anything still reading "To be confirmed" or "Address need to be filled" is a
-deliberate placeholder — real data was never invented for it.
+Anything still reading "Address need to be filled" is a deliberate placeholder —
+real data was never invented for it.
+
+Done: gallery photos, site videos, product specifications, company logo.
 
 - [ ] Fill the shop/godown **address** — appears in all four footers, on
       `contact.html`, and in `assets/js/config.js`
-- [ ] Replace the **six gallery photos** — drop your files into
-      `assets/img/gallery/` and update the `src` and `alt` in `products.html`
-- [ ] Add the **two videos** as `assets/video/site-1.mp4` and `site-2.mp4`,
-      and replace their poster images (see `assets/video/README.txt`)
+- [ ] Check the **captions on videos 3 and 4** in `products.html` actually
+      describe what those clips show
 - [ ] Confirm **working hours** on `contact.html` (currently Mon–Sat 9–19 IST)
 - [ ] Confirm the **delivery area** answer in the `products.html` FAQ
-- [ ] Add the **company logo** and regenerate `assets/img/favicon.svg`
-- [ ] Replace `assets/img/hero-placeholder.svg` with a real photo of the sheet
-      in use on a site
+- [ ] Make the **favicon consistent** — `index.html` uses `favicon.png`, the
+      other pages use `favicon.svg`
 - [ ] Add `assets/img/og-image.jpg` (1200×630, shown when the link is shared on
       WhatsApp or Facebook)
 - [ ] Replace `https://example.com` in every `canonical` / `og:url` tag,
       `robots.txt` and `sitemap.xml`
 - [ ] Add a Google Maps embed to `contact.html`
 - [ ] Configure `formEndpoint` and send a test message
+- [ ] **Compress the gallery photos** — they are PNGs totalling ~4 MB; saving
+      them as JPEG would cut that by roughly 80% with no visible difference
 - [ ] Run <https://pagespeed.web.dev> against the deployed URL
 
 ---

@@ -8,7 +8,7 @@ window.SITE_CONFIG = {
   name: "RAYARU ENTERPRISES",
   email: "rayaruenterprises124@gmail.com ",
   phone: "+91 84310 45368",
-  address: "Address need to be filled",
+  address: "Smt.Vasanthamma # 779 laggere Rajgopalnagar peenya 2nd stage banglore 560058",
 
   /* Digits only, with country code — used to build https://wa.me/ links */
   whatsapp: "918431045368",

@@ -73,10 +73,6 @@ a:not([class]):hover {
   padding-block: var(--space-9);
 }
 
-.section--tight {
-  padding-block: var(--space-8);
-}
-
 .section--alt {
   background-color: var(--color-bg-alt);
 }
@@ -255,8 +251,6 @@ a:not([class]):hover {
 }
 
 .text-center { text-align: center; }
-.mt-0 { margin-top: 0; }
-.mb-0 { margin-bottom: 0; }
 
 /* ==========================================================================
    Responsive

@@ -8,7 +8,6 @@
   --color-brand: #1a5fb4;
   --color-brand-dark: #14498a;
   --color-brand-light: #e8f0fb;
-  --color-accent: #f5a524;
 
   /* --- Neutrals ---------------------------------------------------------- */
   --color-text: #1b1f24;
@@ -32,7 +31,6 @@
   --text-base: 1.0625rem; /* 17px */
   --text-lg: 1.25rem;     /* 20px */
   --text-xl: 1.5rem;      /* 24px */
-  --text-2xl: 2rem;       /* 32px */
   --text-3xl: 2.5rem;     /* 40px */
   --text-4xl: 3.25rem;    /* 52px */
 
@@ -79,7 +77,6 @@
   --color-brand: #62a0ea;
   --color-brand-dark: #4a8ad4;
   --color-brand-light: #1c2b3f;
-  --color-accent: #f8c76a;
 
   --color-text: #d5dae0;
   --color-text-muted: #8d97a1;
